@@ -2,66 +2,17 @@
 
 > Think. Write. Remember.
 
-Aether is a personal, offline-first AI notebook for iPad, designed around handwriting, knowledge organization, and intelligent study tools.
+Aether is a personal, offline-first AI notebook for iPad. The first workflow
+is writing with Apple Pencil and organizing pages into notebooks and folders.
+The longer-term goals include PDF annotation, audio, AI summaries, flashcards
+and a personal knowledge graph.
 
-## Vision
+## Development
 
-Aether combines handwritten notes, PDFs, audio, AI, and knowledge management into a single application focused on learning and productivity.
+The SwiftUI and PencilKit app targets iPadOS 17 or later. The Swift core
+runs on Linux. Device compilation, signing and Apple Pencil behavior still
+need validation. Use sample notes during development.
 
-## Goals
-
-- Fast Apple Pencil handwriting
-- Notebook and folder organization
-- PDF annotation
-- AI-powered summaries
-- Flashcard generation
-- Offline-first architecture
-- Local storage
-- Personal knowledge graph
-
-## Tech Stack
-
-- Swift
-- SwiftUI
-- PencilKit
-- SwiftData
-- PDFKit
-- Vision
-- Core ML (future)
-
-## Status
-
-🚧 In Development (Sprint 0)# Aether
-
-> Think. Write. Remember.
-
-Aether is a personal, offline-first AI notebook for iPad, designed around handwriting, knowledge organization, and intelligent study tools.
-
-## Vision
-
-Aether combines handwritten notes, PDFs, audio, AI, and knowledge management into a single application focused on learning and productivity.
-
-## Goals
-
-- Fast Apple Pencil handwriting
-- Notebook and folder organization
-- PDF annotation
-- AI-powered summaries
-- Flashcard generation
-- Offline-first architecture
-- Local storage
-- Personal knowledge graph
-
-## Tech Stack
-
-- Swift
-- SwiftUI
-- PencilKit
-- SwiftData
-- PDFKit
-- Vision
-- Core ML (future)
-
-## Status
-
-🚧 In Development (Sprint 0)
+- [Vision](Docs/Vision.md) and [recovered requirements](Docs/Requirements.md)
+- [Architecture](Docs/Architecture.md) and [local storage](Docs/Database.md)
+- [Proposed roadmap](Docs/Roadmap.md)
