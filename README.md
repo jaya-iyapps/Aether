@@ -16,3 +16,7 @@ need validation. Use sample notes during development.
 - [Vision](Docs/Vision.md) and [recovered requirements](Docs/Requirements.md)
 - [Architecture](Docs/Architecture.md) and [local storage](Docs/Database.md)
 - [Proposed roadmap](Docs/Roadmap.md)
+- [Linux setup, xtool limits and iPad checks](Docs/Development.md)
+
+Run `swift test` for the portable core. Run `python3 Scripts/export-playground.py`
+to create a source archive for Swift Playground on the iPad.
